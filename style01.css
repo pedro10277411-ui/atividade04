@@ -1,0 +1,98 @@
+/* Desktop */
+body {
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f2f2f2;
+}
+
+/* Cabeçalho */
+header {
+    background-color: rgb(88, 127, 66);
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+header a {
+    color: rgb(219, 160, 160);
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+/* Estrutura principal usando Grid */
+.container {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+}
+
+/* Menu lateral */
+.menu {
+    background-color: rgb(41, 251, 4);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+/* Área dos cursos */
+.cursos {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* Card */
+.card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.imagem {
+    height: 100px;
+    background-color: #0ff507;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: rgb(33, 246, 5);
+    color: white;
+    border: none;
+    padding: 8px;
+    width: 100%;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .cursos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Celular */
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cursos {
+        grid-template-columns: 1fr;
+    }
+}
